@@ -1,0 +1,12 @@
+# 가상환경
+.venv/
+
+# Gemini API 키
+.streamlit/secrets.toml
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# 환경 설정
+.env
