@@ -2,7 +2,7 @@
 import json
 
 import streamlit as st
-from google import genai
+from google import gemini
 from google.genai import types
 
 MODEL = "gemini-3.5-flash-lite"
