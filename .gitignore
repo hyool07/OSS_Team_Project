@@ -9,4 +9,4 @@ __pycache__/
 *.pyc
 
 # 환경 설정
-.env
+.venv
